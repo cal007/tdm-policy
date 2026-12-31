@@ -3,7 +3,7 @@
     "http://www.w3.org/ns/odrl.jsonld",
     { "tdm": "http://www.w3.org/ns/tdmrep#" }
   ],
-  "uid": "https://github.com/cal007/tdm-policy/tdm-policy.json",
+  "uid": "https://github.com/cal007/tdm-policy/blob/main/tdm-policy.json",
   "@type": "Offer",
   "profile": "http://www.w3.org/ns/tdmrep",
   "assigner": {
